@@ -1,0 +1,6 @@
+{
+  "name": "Natal Continente Modelo Marco",
+  "description": "Rede social e programa do Jantar de Natal do Continente Modelo de Marco de Canaveses",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
